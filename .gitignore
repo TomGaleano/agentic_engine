@@ -1,0 +1,13 @@
+output.txt
+node_modules
+dist
+build
+.mastra
+.env.development
+.env
+coverage
+npm-debug.log*
+*.log
+*.db
+*.db-*
+.codex
